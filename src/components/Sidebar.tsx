@@ -23,6 +23,7 @@ const NAV: Record<SessionUser["role"], { href: string; label: string }[]> = {
     { href: "/admin/users", label: "Users" },
     { href: "/admin/roadmaps", label: "Roadmaps" },
     { href: "/admin/reports", label: "Reports" },
+    { href: "/admin/system", label: "System" },
   ],
   INTERVIEWER: [{ href: "/interviewer", label: "My Rounds" }],
 };

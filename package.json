@@ -12,7 +12,8 @@
     "db:seed": "tsx prisma/seed.ts",
     "db:reset": "prisma migrate reset --force",
     "user:password": "tsx prisma/set-password.ts",
-    "user:hash": "tsx prisma/set-password.ts --hash"
+    "user:hash": "tsx prisma/set-password.ts --hash",
+    "os:race": "tsx scripts/os-race-demo.ts"
   },
   "prisma": {
     "seed": "tsx prisma/seed.ts"
