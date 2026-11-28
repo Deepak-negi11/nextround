@@ -72,7 +72,8 @@ export default async function RoundManage({ params }: { params: Promise<{ id: st
             </p>
           </div>
           <div className="flex gap-2">
-            {round.roundStatus === "SCHEDULED" && <AnnounceForm roundId={round.id} />}
+            {/* Keyed by the shortlist size, so an old "shortlist first" error clears once a shortlist is saved. */}
+            {round.roundStatus === "SCHEDULED" && <AnnounceForm key={inRunning.length} roundId={round.id} />}
           </div>
         </div>
         {/* Persistent status line: a form's own success message disappears once the round moves on. */}

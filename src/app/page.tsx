@@ -210,12 +210,13 @@ export default async function Home() {
                   Real journeys from seniors who landed the offer — the exact rounds and prep that worked.
                 </p>
               </div>
-              <ol className="flex flex-1 items-center gap-2 text-xs text-muted-foreground" aria-hidden>
+              {/* Vertical list on phones (the four labels don't fit in one row), a connected row from md up. */}
+              <ol className="flex flex-1 flex-col items-start gap-2 text-xs text-muted-foreground md:flex-row md:items-center" aria-hidden>
                 {["2nd yr: DSA", "3rd yr: intern", "Interviews", "PPO · 50 LPA"].map((step, i, arr) => (
-                  <li key={step} className="flex flex-1 items-center gap-2 last:flex-none">
+                  <li key={step} className="flex items-center gap-2 md:flex-1 md:last:flex-none">
                     <span className="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-primary font-mono text-[10px] text-primary-foreground">{i + 1}</span>
                     <span className="whitespace-nowrap">{step}</span>
-                    {i < arr.length - 1 && <span className="h-px flex-1 bg-border" />}
+                    {i < arr.length - 1 && <span className="hidden h-px flex-1 bg-border md:block" />}
                   </li>
                 ))}
               </ol>
